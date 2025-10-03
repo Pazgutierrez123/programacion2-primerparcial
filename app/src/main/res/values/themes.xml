@@ -1,0 +1,8 @@
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.ClinicaPlus" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorPrimaryVariant">@color/primaryDarkColor</item>
+        <item name="colorSecondary">@color/accentColor</item>
+    </style>
+</resources>

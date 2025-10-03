@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.clinicaplus.app-main-50:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/layout_item_paciente.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/layout/item_paciente.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/layout_fragment_paciente_form.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/layout/fragment_paciente_form.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/menu_bottom_menu.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/menu/bottom_menu.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/drawable_ic_home.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/layout_activity_main.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/layout_fragment_paciente_list.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/layout/fragment_paciente_list.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.clinicaplus.app-main-50:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/drawable_ic_clinic_foreground.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/drawable/ic_clinic_foreground.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/drawable_ic_people.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/drawable/ic_people.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.clinicaplus.app-main-50:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.clinicaplus.app-main-50:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.clinicaplus.app-main-50:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.clinicaplus.app-main-50:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/drawable_ic_calendar.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/layout_fragment_cita_list.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/layout/fragment_cita_list.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.clinicaplus.app-main-50:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.clinicaplus.app-main-50:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.clinicaplus.app-main-50:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/layout_item_cita.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/layout/item_cita.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/layout_fragment_dashboard.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.clinicaplus.app-main-50:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-debug-48:/layout_fragment_cita_form.xml.flat",
+        "source": "com.example.clinicaplus.app-main-50:/layout/fragment_cita_form.xml"
+    }
+]

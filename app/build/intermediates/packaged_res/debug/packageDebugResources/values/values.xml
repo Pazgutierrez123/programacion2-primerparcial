@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accentColor">#00C853</color>
+    <color name="black">#000000</color>
+    <color name="primaryColor">#2962FF</color>
+    <color name="primaryDarkColor">#0039CB</color>
+    <color name="white">#FFFFFF</color>
+    <string name="agregar">Agregar</string>
+    <string name="app_name">ClinicaPlus</string>
+    <string name="editar">Editar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="guardar">Guardar</string>
+    <string name="menu_citas">Citas</string>
+    <string name="menu_dashboard">Inicio</string>
+    <string name="menu_pacientes">Pacientes</string>
+    <string name="sin_datos">Sin datos</string>
+    <style name="Theme.ClinicaPlus" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorPrimaryVariant">@color/primaryDarkColor</item>
+        <item name="colorSecondary">@color/accentColor</item>
+    </style>
+</resources>

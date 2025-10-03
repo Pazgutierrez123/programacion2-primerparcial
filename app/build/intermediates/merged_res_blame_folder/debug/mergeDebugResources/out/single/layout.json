@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.example.clinicaplus.app-mergeDebugResources-47:/layout/fragment_cita_list.xml",
+        "source": "com.example.clinicaplus.app-main-50:/layout/fragment_cita_list.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-mergeDebugResources-47:/layout/fragment_paciente_form.xml",
+        "source": "com.example.clinicaplus.app-main-50:/layout/fragment_paciente_form.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-mergeDebugResources-47:/layout/item_paciente.xml",
+        "source": "com.example.clinicaplus.app-main-50:/layout/item_paciente.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-mergeDebugResources-47:/layout/fragment_cita_form.xml",
+        "source": "com.example.clinicaplus.app-main-50:/layout/fragment_cita_form.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-mergeDebugResources-47:/layout/fragment_dashboard.xml",
+        "source": "com.example.clinicaplus.app-main-50:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-mergeDebugResources-47:/layout/fragment_paciente_list.xml",
+        "source": "com.example.clinicaplus.app-main-50:/layout/fragment_paciente_list.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-mergeDebugResources-47:/layout/item_cita.xml",
+        "source": "com.example.clinicaplus.app-main-50:/layout/item_cita.xml"
+    },
+    {
+        "merged": "com.example.clinicaplus.app-mergeDebugResources-47:/layout/activity_main.xml",
+        "source": "com.example.clinicaplus.app-main-50:/layout/activity_main.xml"
+    }
+]

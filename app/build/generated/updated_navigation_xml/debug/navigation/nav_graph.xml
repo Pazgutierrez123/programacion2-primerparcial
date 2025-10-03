@@ -1,0 +1,43 @@
+<navigation
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+app:startDestination="@id/dashboardFragment" >
+<fragment
+    android:id="@+id/dashboardFragment"
+    android:name="com.example.clinicaplus.ui.dashboard.DashboardFragment"
+    android:label="Inicio"
+    tools:layout="@layout/fragment_dashboard" />
+<fragment
+    android:id="@+id/pacienteListFragment"
+    android:name="com.example.clinicaplus.ui.pacientes.PacienteListFragment"
+    android:label="Pacientes"
+    tools:layout="@layout/fragment_paciente_list" >
+
+    <action
+        android:id="@+id/action_pacienteList_to_pacienteForm"
+        app:destination="@id/pacienteFormFragment" />
+
+</fragment>
+<fragment
+    android:id="@+id/pacienteFormFragment"
+    android:name="com.example.clinicaplus.ui.pacientes.PacienteFormFragment"
+    android:label="Paciente"
+    tools:layout="@layout/fragment_paciente_form" />
+<fragment
+    android:id="@+id/citaListFragment"
+    android:name="com.example.clinicaplus.ui.citas.CitaListFragment"
+    android:label="Citas"
+    tools:layout="@layout/fragment_cita_list" >
+
+    <action
+        android:id="@+id/action_citaList_to_citaForm"
+        app:destination="@id/citaFormFragment" />
+
+</fragment>
+<fragment
+    android:id="@+id/citaFormFragment"
+    android:name="com.example.clinicaplus.ui.citas.CitaFormFragment"
+    android:label="Cita"
+    tools:layout="@layout/fragment_cita_form" />
+</navigation>

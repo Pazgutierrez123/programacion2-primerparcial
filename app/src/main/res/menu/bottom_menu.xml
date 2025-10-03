@@ -1,0 +1,6 @@
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/dashboardFragment" android:title="@string/menu_dashboard" android:icon="@drawable/ic_home"/>
+    <item android:id="@+id/pacienteListFragment" android:title="@string/menu_pacientes" android:icon="@drawable/ic_people"/>
+    <item android:id="@+id/citaListFragment" android:title="@string/menu_citas" android:icon="@drawable/ic_calendar"/>
+</menu>

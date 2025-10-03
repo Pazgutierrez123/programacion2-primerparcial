@@ -1,0 +1,12 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:padding="16dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <EditText android:id="@+id/etPacienteId" android:hint="Paciente ID" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etMedicoId" android:hint="Médico ID" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etFecha" android:hint="Fecha (YYYY-MM-DD HH:MM)" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etMotivo" android:hint="Motivo" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnGuardar" android:text="@string/guardar" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>
